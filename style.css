@@ -1,0 +1,146 @@
+CSS
+/* ========================================================
+   ESTILO DO BLOG: POESIA ACÚSTICA (Dark Theme / Urbano)
+   ======================================================== */
+
+/* Reset simples e fonte padrão */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0d0f12;
+    color: #e0e6ed;
+    line-height: 1.6;
+    padding: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Cabeçalho principal */
+header {
+    background: linear-gradient(135deg, #1a1c23 0%, #252836 100%);
+    border-left: 5px solid #ffb703;
+    border-radius: 8px;
+    padding: 30px 20px;
+    text-align: center;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+header h1 {
+    color: #ffffff;
+    font-size: 2.2rem;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+header p {
+    color: #ffb703;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+/* Container de Conteúdo */
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Cards dos Post/Artigos */
+article {
+    background-color: #161821;
+    border: 1px solid #272a37;
+    border-radius: 8px;
+    padding: 22px;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+article:hover {
+    transform: translateY(-3px);
+    border-color: #ffb703;
+}
+
+article h2 {
+    color: #ffb703;
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+    border-bottom: 1px dashed #33394b;
+}
+
+article p {
+    color: #c5cedb;
+    font-size: 1rem;
+    text-align: justify;
+}
+
+/* Rodapé */
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    text-align: center;
+    background-color: #161821;
+    border-top: 2px solid #ffb703;
+    border-radius: 6px;
+}
+
+footer p {
+    color: #8a99ad;
+    font-size: 0.9rem;
+}
+
+/* ========================================================
+   CUSTOMIZAÇÕES ADICIONAIS / DETALHES DE ACABAMENTO
+   ======================================================== */
+
+/* Efeito de destaque ao selecionar texto */
+::selection {
+    background-color: #ffb703;
+    color: #0d0f12;
+}
+
+/* Animação suave para links */
+a {
+    color: #ffb703;
+    text-decoration: none;
+    transition: color 0.2s ease, text-decoration 0.2s ease;
+}
+
+a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* Badge estilizada para destacar tags ou tópicos */
+.tag {
+    display: inline-block;
+    background-color: #252836;
+    color: #ffb703;
+    font-size: 0.8rem;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 12px;
+    border: 1px solid #33394b;
+    margin-bottom: 10px;
+}
+
+/* Responsividade para telas menores (celulares) */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 1.6rem;
+    }
+
+    article {
+        padding: 15px;
+    }
+}
